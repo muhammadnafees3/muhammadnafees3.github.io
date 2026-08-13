@@ -493,3 +493,7 @@ footer { padding: 30px 0; background: #fff; border-top: 1px solid var(--line); }
   outline: 3px solid rgba(14, 92, 168, .25);
   outline-offset: 2px;
 }
+.hero-copy h1 {
+  font-size: clamp(2rem, 3.5vw, 3.3rem);
+  line-height: 1.1;
+}
