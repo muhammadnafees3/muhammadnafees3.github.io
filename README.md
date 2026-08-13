@@ -26,7 +26,6 @@ The user's professional photo has already been added as:
 
 Open `projects.js`, copy one existing project object, and update:
 - name
-- url
 - niche
 - market
 - startDate
@@ -57,3 +56,9 @@ Then upload/replace the files inside `assets/`.
 Commit the changes. GitHub Pages will update the same live URL automatically:
 
 `https://muhammadnafees3.github.io/`
+
+
+## Project Link Policy
+
+Project website URLs are intentionally not linked anywhere in the portfolio.
+The arrow button on every Featured Case Study and More SEO Project opens the related Google Search Console screenshot instead.

@@ -23,7 +23,7 @@ function projectCard(project) {
       <div class="project-body">
         <div class="project-head">
           <span>${project.niche} · ${project.market}</span>
-          <a href="${project.url}" target="_blank" rel="noopener" aria-label="Visit ${project.name}">↗</a>
+          <button class="project-proof-btn zoom-btn-inline" type="button" data-image="${project.image}" data-title="${project.name} — Google Search Console Evidence" aria-label="View Google Search Console evidence for ${project.name}">↗</button>
         </div>
         <h3>${project.name}</h3>
         <div class="result-grid">
@@ -48,7 +48,7 @@ function selectedProjectCard(project) {
           <h3>${project.name}</h3>
           <span class="market">${project.market}</span>
         </div>
-        <a class="project-link" href="${project.url}" target="_blank" rel="noopener" aria-label="Visit ${project.name}">↗</a>
+        <button class="project-link project-proof-btn" type="button" data-image="${project.image}" data-title="${project.name} — Google Search Console Evidence" aria-label="View Google Search Console evidence for ${project.name}">↗</button>
       </div>
       <div class="selected-results">
         <div><small>Clicks</small><strong>${project.clicks}</strong></div>
@@ -106,7 +106,7 @@ function closeLightbox() {
 }
 
 document.addEventListener('click', (event) => {
-  const btn = event.target.closest('.zoom-btn');
+  const btn = event.target.closest('.zoom-btn, .project-proof-btn');
   if (btn) openLightbox(btn.dataset.image, btn.dataset.title);
 });
 

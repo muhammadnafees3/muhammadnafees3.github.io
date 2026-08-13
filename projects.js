@@ -1,7 +1,6 @@
 const portfolioProjects = [
   {
     name: "Eagle Falls Dentistry",
-    url: "https://eaglefalls.com/",
     niche: "Dental",
     market: "United States",
     startDate: "12 January 2026",
@@ -14,7 +13,6 @@ const portfolioProjects = [
   },
   {
     name: "Coastal Drains",
-    url: "https://coastaldrains.co.uk/",
     niche: "Drainage Services",
     market: "Lancing, England",
     startDate: "20 January 2026",
@@ -27,7 +25,6 @@ const portfolioProjects = [
   },
   {
     name: "Sussex Water Mains",
-    url: "https://sussexwatermains.co.uk/",
     niche: "Plumbing Services",
     market: "England",
     startDate: "1 February 2026",
@@ -40,7 +37,6 @@ const portfolioProjects = [
   },
   {
     name: "Infinity Knife Co.",
-    url: "https://infinityknifeco.com/",
     niche: "Ecommerce",
     market: "Houston, United States",
     startDate: "5 February 2026",
@@ -53,7 +49,6 @@ const portfolioProjects = [
   },
   {
     name: "Hatch Studios",
-    url: "https://hatchstudios.com/",
     niche: "Video Production",
     market: "United States",
     startDate: "5 February 2026",
@@ -66,7 +61,6 @@ const portfolioProjects = [
   },
   {
     name: "Essentials Dental",
-    url: "https://essentialsdental.com/",
     niche: "Dental",
     market: "Italy",
     startDate: "5 February 2026",
@@ -79,7 +73,6 @@ const portfolioProjects = [
   },
   {
     name: "Best Cafes",
-    url: "https://bestcafes.co.uk/",
     niche: "Cafe Directory",
     market: "United Kingdom",
     startDate: "12 October 2025",
@@ -92,7 +85,6 @@ const portfolioProjects = [
   },
   {
     name: "CarBackground.ai",
-    url: "https://carbackground.ai/",
     niche: "AI Background Removal Tool",
     market: "Online / Global",
     startDate: "1 November 2025",
@@ -105,7 +97,6 @@ const portfolioProjects = [
   },
   {
     name: "FRS Roof",
-    url: "https://frsroof.com/",
     niche: "Roofing",
     market: "United States",
     startDate: "5 September 2025",
@@ -118,7 +109,6 @@ const portfolioProjects = [
   },
   {
     name: "The Advanced Dental Center",
-    url: "https://www.theadvanceddentalcenter.com/",
     niche: "Dental",
     market: "United States",
     startDate: "21 August 2025",
@@ -131,7 +121,6 @@ const portfolioProjects = [
   },
   {
     name: "Force One Homes",
-    url: "https://www.forceonehomes.co.uk/",
     niche: "Builders",
     market: "United Kingdom",
     startDate: "13 December 2025",

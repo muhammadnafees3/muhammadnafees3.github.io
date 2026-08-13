@@ -454,3 +454,42 @@ footer { padding: 30px 0; background: #fff; border-top: 1px solid var(--line); }
   .profile-shell { width: 76px; height: 76px; flex-basis: 76px; }
   .hero-visual { min-height: 450px; }
 }
+
+
+/* --- Project proof buttons: arrows open GSC screenshots, never external websites --- */
+.project-proof-btn {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+.project-head .project-proof-btn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--navy);
+  background: var(--soft);
+  font-size: 16px;
+  transition: transform .2s ease, background .2s ease;
+}
+.selected-project .project-proof-btn {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--navy);
+  font-weight: 850;
+  transition: transform .2s ease, background .2s ease;
+}
+.project-proof-btn:hover {
+  transform: translateY(-1px);
+  background: #e7f1fa;
+}
+.project-proof-btn:focus-visible {
+  outline: 3px solid rgba(14, 92, 168, .25);
+  outline-offset: 2px;
+}
