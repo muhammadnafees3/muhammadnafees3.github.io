@@ -419,3 +419,38 @@ footer { padding: 30px 0; background: #fff; border-top: 1px solid var(--line); }
 @media (max-width: 640px) {
   .approach-grid { grid-template-columns: 1fr; }
 }
+
+
+/* --- Revised polish fixes --- */
+.standalone-tools {
+  background: linear-gradient(180deg, #ffffff, #f7fbff);
+  color: var(--navy);
+}
+.standalone-tools .tools-list span {
+  background: #eef5fb;
+  color: var(--navy);
+  border-color: #d7e4f0;
+}
+.profile-card {
+  width: 290px;
+  padding: 16px 18px;
+  gap: 16px;
+}
+.profile-shell {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 84px;
+  border-radius: 22px;
+}
+.profile-card small { font-size: 11px; }
+.profile-card strong { font-size: 18px; }
+.profile-card span { font-size: 11px; }
+.hero-visual { min-height: 560px; }
+@media (max-width: 980px) {
+  .hero-visual { min-height: 500px; }
+}
+@media (max-width: 760px) {
+  .profile-card { width: 255px; }
+  .profile-shell { width: 76px; height: 76px; flex-basis: 76px; }
+  .hero-visual { min-height: 450px; }
+}
