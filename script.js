@@ -13,6 +13,63 @@ document.querySelectorAll('.main-nav a').forEach(link => {
   });
 });
 
+function projectCard(project) {
+  return `
+    <article class="project-card reveal">
+      <div class="project-media">
+        <img src="${project.image}" alt="Google Search Console performance comparison for ${project.name}" loading="lazy" />
+        <button class="zoom-btn" data-image="${project.image}" data-title="${project.name} — Google Search Console evidence">View GSC</button>
+      </div>
+      <div class="project-body">
+        <div class="project-head">
+          <span>${project.niche} · ${project.market}</span>
+          <a href="${project.url}" target="_blank" rel="noopener" aria-label="Visit ${project.name}">↗</a>
+        </div>
+        <h3>${project.name}</h3>
+        <div class="result-grid">
+          <div><small>Clicks</small><strong>${project.clicks}</strong></div>
+          <div><small>Impressions</small><strong>${project.impressions}</strong></div>
+        </div>
+        <p>${project.summary}</p>
+        <div class="project-scope">${project.scope.map(item => `<span>${item}</span>`).join('')}</div>
+        <div class="project-meta-line">Project start: ${project.startDate}</div>
+        <span class="evidence-note">Performance figures are shown from the Google Search Console comparison captured in the project record.</span>
+      </div>
+    </article>
+  `;
+}
+
+function selectedProjectCard(project) {
+  return `
+    <article class="selected-project reveal">
+      <div class="selected-project-top">
+        <div>
+          <span class="niche">${project.niche}</span>
+          <h3>${project.name}</h3>
+          <span class="market">${project.market}</span>
+        </div>
+        <a class="project-link" href="${project.url}" target="_blank" rel="noopener" aria-label="Visit ${project.name}">↗</a>
+      </div>
+      <div class="selected-results">
+        <div><small>Clicks</small><strong>${project.clicks}</strong></div>
+        <div><small>Impressions</small><strong>${project.impressions}</strong></div>
+      </div>
+      <p>${project.summary}</p>
+      <div class="project-scope">${project.scope.slice(0, 3).map(item => `<span>${item}</span>`).join('')}</div>
+    </article>
+  `;
+}
+
+const featuredContainer = document.getElementById('featured-projects');
+const selectedContainer = document.getElementById('selected-projects');
+
+if (featuredContainer && Array.isArray(portfolioProjects)) {
+  featuredContainer.innerHTML = portfolioProjects.filter(project => project.featured).map(projectCard).join('');
+}
+if (selectedContainer && Array.isArray(portfolioProjects)) {
+  selectedContainer.innerHTML = portfolioProjects.filter(project => !project.featured).map(selectedProjectCard).join('');
+}
+
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -48,8 +105,9 @@ function closeLightbox() {
   lightboxImg.src = '';
 }
 
-document.querySelectorAll('.zoom-btn').forEach(btn => {
-  btn.addEventListener('click', () => openLightbox(btn.dataset.image, btn.dataset.title));
+document.addEventListener('click', (event) => {
+  const btn = event.target.closest('.zoom-btn');
+  if (btn) openLightbox(btn.dataset.image, btn.dataset.title);
 });
 
 lightboxClose?.addEventListener('click', closeLightbox);
